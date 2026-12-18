@@ -1,7 +1,7 @@
 {
-  "week_of": "2026-11-30",
+  "week_of": "2027-01-04",
   "timezone": "America/Los_Angeles",
-  "updated": "2026-11-27T06:07:00-08:00",
+  "updated": "2026-12-18T06:05:00-08:00",
   "audience": "teacher",
   "bells": [
     {
@@ -94,251 +94,209 @@
   ],
   "courses": {
     "Eng II": {
-      "title": "Unit 2 open: Aristotle, Gyges, Cicero; Vocab Week 10 overlay",
+      "title": "The Cold Equations leftover; Vocab Week 13 overlay; do not open Unit 2",
       "days": {
         "Monday": {
-          "run": "student reader Aristotle on Voluntary Action; introduce weekly vocabulary",
+          "run": "reading-skills opener; introduce weekly vocabulary; finish The Cold Equations if still open, else leftover",
           "have": [
-            "student reader Aristotle on Voluntary Action",
-            "teacher guide (U2L1TG) 1 copy",
-            "Vocabulary Week 10 deck",
+            "Vocabulary Week 13 deck",
+            "The Cold Equations class set if still open",
             "lined paper"
           ],
           "collect": [],
           "hold": [
-            "Lesson 7 skipped: do not print the reader",
-            "do not issue Focus Lab worksheets (U2L1FL)",
-            "do not reprint Unit 1 portfolio guide"
+            "do not open Unit 2",
+            "Lesson 7 skipped: do not print the reader"
           ],
           "due": []
         },
         "Tuesday": {
-          "run": "Responsibility and Mixed Actions Focus Lab (U2L1FL)",
+          "run": "reading-skills opener; continue Monday's Cold Equations leftover",
           "have": [
-            "Focus Lab worksheets (U2L1FL)",
-            "marked Aristotle readers"
+            "The Cold Equations class set if still open",
+            "lined paper"
           ],
           "collect": [],
           "hold": [
-            "do not open the Gyges story until the lab is in"
+            "do not open Unit 2"
           ],
-          "due": [
-            {
-              "name": "Focus Lab worksheets (U2L1FL)",
-              "id": "U2L1FL",
-              "due": "2026-12-02",
-              "note": "worksheet due next school day"
-            }
-          ]
+          "due": []
         },
         "Wednesday": {
-          "run": "literary buildup Gyges and Candaules; Vocab Pics",
+          "run": "reading-skills opener; Vocab Pics; continue Monday's node",
           "have": [
-            "literary buildup Gyges and Candaules",
-            "lined paper",
-            "Vocab Pics (apathy, contradict, diverse, elicit, frivolous, hypothetical)"
+            "Vocab Pics (allege, biased, credible, deter, explicit, feasible)",
+            "The Cold Equations class set if still open"
           ],
           "collect": [
-            "Focus Lab worksheets (U2L1FL)",
             "Vocab Pics"
           ],
           "hold": [
-            "no U2L1STG in the repo — use the packet",
-            "do not open Cicero today"
+            "do not open Unit 2"
           ],
           "due": [
             {
               "name": "Vocab Pics",
               "id": null,
-              "due": "2026-12-02",
+              "due": "2027-01-06",
               "note": "same Wednesday"
             }
           ]
         },
         "Thursday": {
-          "run": "student reader Cicero on Fate, if Wednesday closed the story",
+          "run": "reading-skills opener; verbal vocabulary test; portfolio check; continue Monday's node",
           "have": [
-            "student reader Cicero on Fate",
-            "teacher guide (U2L2TG) 1 copy",
-            "lined paper"
-          ],
-          "collect": [],
-          "hold": [
-            "if Gyges is still open, stay there",
-            "do not issue Focus Lab worksheets (U2L2FL) today"
-          ],
-          "due": []
-        },
-        "Friday": {
-          "run": "Causes, Fate, and Choice Focus Lab (U2L2FL); verbal vocabulary test; portfolio check",
-          "have": [
-            "Focus Lab worksheets (U2L2FL)",
-            "verbal-test script (Week 10)",
+            "verbal-test script (Week 13)",
             "student portfolios"
           ],
           "collect": [],
           "hold": [
-            "do not open Augustine",
+            "do not open Unit 2",
             "Lesson 7 skipped"
           ],
-          "due": [
-            {
-              "name": "Focus Lab worksheets (U2L2FL)",
-              "id": "U2L2FL",
-              "due": "2026-12-07",
-              "note": "worksheet due next school day"
-            }
-          ]
+          "due": []
+        },
+        "Friday": {
+          "run": "Work/PD",
+          "have": [],
+          "collect": [],
+          "hold": [],
+          "due": []
         }
       }
     },
     "Eng IV": {
-      "title": "Lesson 9 Gareth 9F-9J",
+      "title": "King Arthur wrap leftover / Story Window catch-up; do not open Beowulf",
       "days": {
         "Monday": {
-          "run": "student reader Seven Men's Strength (9F), or finish 9E",
+          "run": "finish 10F or King Arthur wrap if still open; else Story Window catch-up",
           "have": [
-            "student reader Seven Men's Strength",
-            "teacher guide (L9FTG) 1 copy",
+            "Lesson 10 packets already issued",
             "lined paper"
           ],
           "collect": [],
           "hold": [
+            "do not open Beowulf",
             "8E stays skipped",
-            "this packet still says Beaumains"
+            "do not print a new letter unless named"
           ],
           "due": []
         },
         "Tuesday": {
-          "run": "student reader Out of His Sight (9G)",
+          "run": "continue wrap leftover or Story Window catch-up",
           "have": [
-            "student reader Out of His Sight",
-            "teacher guide (L9GTG) 1 copy",
             "lined paper"
           ],
           "collect": [],
           "hold": [
-            "8E stays skipped"
+            "do not open Beowulf",
+            "do not put two new letters on one day"
           ],
           "due": []
         },
         "Wednesday": {
-          "run": "student reader The Tenth Night (9H)",
+          "run": "continue wrap leftover or Story Window catch-up",
           "have": [
-            "student reader The Tenth Night",
-            "teacher guide (L9HTG) 1 copy",
             "lined paper"
           ],
           "collect": [],
           "hold": [
+            "do not open Beowulf",
             "do not open a camelot paper sheet"
           ],
           "due": []
         },
         "Thursday": {
-          "run": "student reader A Man of Worship (9I)",
+          "run": "continue wrap leftover or Story Window catch-up; portfolio check",
           "have": [
-            "student reader A Man of Worship",
-            "teacher guide (L9ITG) 1 copy",
+            "student portfolios",
             "lined paper"
           ],
           "collect": [],
           "hold": [
-            "do not start the tournament fighting"
+            "do not open Beowulf",
+            "8E stays skipped"
           ],
           "due": []
         },
         "Friday": {
-          "run": "student reader By His Hair (9J); portfolio check",
-          "have": [
-            "student reader By His Hair",
-            "teacher guide (L9JTG) 1 copy",
-            "student portfolios"
-          ],
+          "run": "Work/PD",
+          "have": [],
           "collect": [],
-          "hold": [
-            "do not open 9K",
-            "do not open Beowulf",
-            "8E stays skipped"
-          ],
+          "hold": [],
           "due": []
         }
       }
     },
     "WR 121": {
-      "title": "Cycle 9 circular reasoning, if Friday quiz closed",
+      "title": "Whately week 11 then week 12; practice paper due Thu if topic named",
       "days": {
         "Monday": {
-          "run": "leftover short quiz if still out; else Whately Week 9 reading",
+          "run": "Whately Week 11 reading",
           "have": [
-            "Whately Week 9 reading",
-            "leftover short quiz if still out",
+            "Whately Week 11 reading",
             "lined paper"
           ],
-          "collect": [
-            "leftover short quiz if still out"
-          ],
+          "collect": [],
           "hold": [
-            "do not open the visual lecture today",
-            "do not open Logic Lab (U1L9LL)"
+            "do not open a visual lecture",
+            "do not hand out Logic Lab worksheets (U1L11LL)",
+            "logic review is not restored"
           ],
           "due": []
         },
         "Tuesday": {
-          "run": "Cycle 9 visual lecture; open index.html",
+          "run": "Whately Week 12 reading; give practice-paper topic",
           "have": [
-            "Week 9 lecture folder"
+            "Whately Week 12 reading",
+            "lined paper"
           ],
           "collect": [],
           "hold": [
-            "do not open Logic Lab (U1L9LL)",
-            "if Monday stayed on the quiz, run the reader today instead"
+            "do not invent the practice-paper question",
+            "do not hand out U1L6SP as the practice paper"
           ],
           "due": []
         },
         "Wednesday": {
-          "run": "Cycle 9 writing on lined paper (circular-reasoning tool)",
+          "run": "practice paper on lined paper",
           "have": [
             "lined paper"
           ],
           "collect": [],
           "hold": [
-            "no weekly-paper PDF — do not invent a prewrite",
-            "do not issue Formal Paper B"
+            "do not open a lecture or Logic Lab"
           ],
           "due": []
         },
         "Thursday": {
-          "run": "Continue Cycle 9 writing",
+          "run": "practice paper due if the topic was named; portfolio check",
           "have": [
+            "student portfolios",
             "lined paper"
           ],
-          "collect": [],
-          "hold": [
-            "do not open Logic Lab (U1L9LL)",
-            "do not issue Formal Paper B"
+          "collect": [
+            "practice paper if the topic was named Tuesday"
           ],
-          "due": []
-        },
-        "Friday": {
-          "run": "Finish Cycle 9 writing; portfolio check",
-          "have": [
-            "lined paper",
-            "student portfolios"
-          ],
-          "collect": [],
           "hold": [
-            "do not start Formal Paper B",
-            "do not open Logic Dungeon (U1F2LD)"
+            "do not start a dungeon or Formal Paper B",
+            "research paper due 12/15 is not collected unless he says so"
           ],
           "due": [
             {
-              "name": "Cycle 9 writing",
+              "name": "practice paper",
               "id": null,
-              "due": null,
-              "note": "proposal default last contact day; lock in Friday review — papers run longer unless you lock Friday"
+              "due": "2027-01-07",
+              "note": "topic named Tuesday; do not invent the question"
             }
           ]
+        },
+        "Friday": {
+          "run": "Work/PD",
+          "have": [],
+          "collect": [],
+          "hold": [],
+          "due": []
         }
       }
     }
